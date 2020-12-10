@@ -20,4 +20,4 @@ Sweet Snap Live Filter - Snapchat Filters Face Camera Features:
 
 We are looking forward seeing your feedbacks about this application. Don’t forget to let your friends know about this newest photo application.
 
-[Filters For Selfie](https://play.google.com/store/apps/details?id=net.kawaii.photoeditor.filterforpictures.camera)
+[Snapchat Filters](https://play.google.com/store/apps/details?id=net.kawaii.photoeditor.filterforpictures.camera)
